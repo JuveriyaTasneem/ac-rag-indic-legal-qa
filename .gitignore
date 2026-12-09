@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+__pycache__/
+*.pyc
+.venv/
+data/index.faiss
+.DS_Store
